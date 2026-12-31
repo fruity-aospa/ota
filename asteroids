@@ -1,3 +1,16 @@
 {
-  "updates": []
+  "updates": [
+    {
+      "datetime": "1798676011",
+      "filename": "aospa-calcite-unofficial-asteroids-20261231.zip",
+      "url": "https://downloads.sourceforge.net/project/fruitzail-builds/asteroids/aospa-calcite-unofficial-asteroids-20261231.zip",
+      "recovery_sha256": "1308f1fc8cbded79e57e435205a1749987deccf7db01c66d1fec97915ccc818a",
+      "size": "2741023693",
+      "build_type": "unofficial",
+      "version": "Calcite",
+      "version_code": "1798675973",
+      "android_spl": "2027-01-05",
+      "changelog_device": "OTA updater test"
+    }
+  ]
 }
